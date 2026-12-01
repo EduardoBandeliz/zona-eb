@@ -1,4 +1,6 @@
 ﻿Fecha,Hora,Vendedor,Cliente,Municipio,Estado,Telcel,AT&T,Unefon,Bait,Chips,Tipo,Contacto,Lat,Lng,Nota
+2026-12-01,21:55,Antonio Arias,Rep cel,,,0,10,10,10,30,nuevo,,19.7283169,-101.2215664,
+2026-12-01,21:27,Antonio Arias,Casa carcasa,,,0,0,0,0,0,existente,,19.7283112,-101.2233955,Ya tienen proveedor
 2026-12-01,20:01,Antonio Arias,Innovacel,,,0,0,0,0,0,nuevo,,19.7280488,-101.2230755,
 2026-12-01,19:10,Antonio Arias,Telcel madero chips,Morelia,Michoacán,0,20,10,0,30,existente,José luis,19.7028297,-101.1881379,
 2026-12-01,18:11,Antonio Arias,Telcel madero chips,Morelia,Michoacán,0,0,0,0,0,existente,,19.7028297,-101.1881379,
