@@ -1,4 +1,6 @@
 ﻿Fecha,Hora,Vendedor,Cliente,Municipio,Estado,Telcel,AT&T,Unefon,Bait,Chips,Tipo,Contacto,Lat,Lng,Nota
+2026-12-01,20:01,Antonio Arias,Innovacel,,,0,0,0,0,0,nuevo,,19.7280488,-101.2230755,
+2026-12-01,19:10,Antonio Arias,Telcel madero chips,Morelia,Michoacán,0,20,10,0,30,existente,José luis,19.7028297,-101.1881379,
 2026-12-01,18:11,Antonio Arias,Telcel madero chips,Morelia,Michoacán,0,0,0,0,0,existente,,19.7028297,-101.1881379,
 2026-11-30,23:51,Antonio Arias,Mitel,Morelia,Michoacán,0,0,0,0,0,existente,,19.695958,-101.1896703,
 2026-11-30,22:46,Antonio Arias,W-mobile,,,0,0,0,0,0,nuevo,,19.6500662,-101.2381989,
