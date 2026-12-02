@@ -1,4 +1,7 @@
 ﻿Fecha,Hora,Vendedor,Cliente,Municipio,Estado,Telcel,AT&T,Unefon,Bait,Chips,Tipo,Contacto,Lat,Lng,Nota
+2026-12-02,19:58,Antonio Arias,Recargas y accesorios,Morelia,Michoacán,0,0,0,0,0,nuevo,,19.6678221,-101.1989,Ya tiene proveedor
+2026-12-02,19:28,Antonio Arias,Papeleria,,,0,0,0,0,0,nuevo,David,19.6631892,-101.1993397,No está
+2026-12-02,19:23,Antonio Arias,Comida Blanca,,,20,5,5,10,40,existente,Blanca Reyes,19.6632589,-101.1984845,
 2026-12-02,19:10,Antonio Arias,AcC-Xel,,,0,0,0,0,0,nuevo,,19.6633555,-101.1983882,Cerrado
 2026-12-02,18:58,Antonio Arias,SoluCel,Morelia,Michoacán,20,5,5,15,45,existente,Pedro castillo,19.6686933,-101.198925,
 2026-12-02,18:17,Antonio Arias,Abarrotes don chucho,Tarimbaro,Michoacán,0,0,0,0,0,existente,,19.6733188,-101.1909554,Muchas gente
