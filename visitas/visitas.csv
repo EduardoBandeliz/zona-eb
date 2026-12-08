@@ -1,4 +1,9 @@
 ﻿Fecha,Hora,Vendedor,Cliente,Municipio,Estado,Telcel,AT&T,Unefon,Bait,Chips,Tipo,Contacto,Lat,Lng,Nota
+2026-12-08,18:59,Antonio Arias,Cel electronics,Morelia,Michoacán,0,0,0,0,0,nuevo,,19.7009181,-101.1892544,Cerrado
+2026-12-08,18:53,Antonio Arias,One Click Accesorios,Morelia,Michoacán,0,0,0,0,0,existente,,19.70121,-101.188407,
+2026-12-08,18:22,Eduardo Bandeliz,Peycit Cell,Guadalajara,Jalisco,0,0,0,0,0,existente,,20.63315,-103.38281,
+2026-12-08,18:22,Eduardo Bandeliz,Calpa Cel,Guadalajara,Jalisco,0,0,0,0,0,existente,,20.633688,-103.385874,
+2026-12-08,18:09,Antonio Arias,Mitel,Morelia,Michoacán,0,0,0,0,0,existente,,19.695958,-101.1896703,
 2026-12-08,18:02,Antonio Arias,Celulares plaza,Morelia,Michoacán,0,0,0,0,0,existente,,19.695896,-101.1903526,
 2026-12-08,17:16,Eduardo Bandeliz,EmiCell,San Pedro Tlaquepaque,Jalisco,10,0,0,0,10,nuevo,Luis Alberto Cruz,20.581214,-103.385948,
 2026-12-07,22:23,Antonio Arias,Telcel Zinapécuaro 2,Zinapecuaro,Michoacán,0,0,0,0,0,existente,,19.8598472,-100.8299084,
