@@ -1,4 +1,6 @@
 ﻿Fecha,Hora,Vendedor,Cliente,Municipio,Estado,Telcel,AT&T,Unefon,Bait,Chips,Tipo,Contacto,Lat,Lng,Nota
+2026-12-14,19:01,Antonio Arias,Papelería Rosita,Zinapecuaro,Michoacán,0,0,0,0,0,nuevo,,19.8586331,-100.8255049,No le interesa
+2026-12-14,18:37,Antonio Arias,Tienda Zina 1,Zinapecuaro,Michoacán,10,0,0,10,20,existente,Georgina,19.8582514,-100.8255263,
 2026-12-12,19:15,Antonio Arias,Papelería Matías,Morelia,Michoacán,0,2,5,4,11,existente,José,19.7089143,-101.1741483,
 2026-12-12,18:54,Antonio Arias,Telcel 5 de febrero,Morelia,Michoacán,0,0,0,5,5,existente,,19.7081377,-101.1826423,
 2026-12-12,18:37,Antonio Arias,Telcel 5 de febrero,Morelia,Michoacán,0,0,0,0,0,existente,,19.7081377,-101.1826423,
