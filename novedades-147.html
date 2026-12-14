@@ -5,58 +5,77 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>EB Mobile · Novedades v1.47</title>
 <style>
-  :root{ --bg:#0A0E12; --card:#121820; --card2:#18212B; --line:#243040; --lime:#B6F200; --lime-soft:#1c2a10; --txt:#F2F6FA; --mut:#8CA0B3; }
+  :root{
+    --bg:#0A1628; --bg2:#0D1D33; --card:#102641; --line:#1E3A5C;
+    --cyan:#22D3EE; --cyan-d:#0E7490; --cyan-soft:#0a2f3a;
+    --txt:#EAF4FB; --mut:#8FB0C9;
+  }
   *{ box-sizing:border-box; margin:0; padding:0; -webkit-tap-highlight-color:transparent; }
-  html,body{ height:100%; }
-  body{ background:var(--bg); color:var(--txt); font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif; display:flex; align-items:center; justify-content:center; padding:16px; }
-  .wrap{ width:100%; max-width:420px; }
-  .top{ display:flex; align-items:center; gap:10px; margin-bottom:14px; }
-  .logo{ width:40px; height:40px; border-radius:11px; background:var(--lime); color:#0A0E12; display:flex; align-items:center; justify-content:center; font-weight:800; font-size:17px; }
-  .top b{ font-size:16px; font-weight:700; letter-spacing:.2px; }
-  .top span{ display:block; font-size:12px; color:var(--mut); font-weight:500; }
-  .bars{ display:flex; gap:5px; margin-bottom:16px; }
-  .bars i{ flex:1; height:3px; border-radius:3px; background:var(--line); overflow:hidden; }
-  .bars i b{ display:block; height:100%; width:0; background:var(--lime); }
-  .stage{ background:var(--card); border:1px solid var(--line); border-radius:22px; padding:30px 22px 26px; text-align:center; min-height:330px; display:flex; flex-direction:column; align-items:center; justify-content:center; }
-  .ic{ width:92px; height:92px; border-radius:24px; background:var(--lime-soft); border:1px solid #2c4414; display:flex; align-items:center; justify-content:center; margin-bottom:20px; }
-  .ic svg{ width:46px; height:46px; stroke:var(--lime); fill:none; stroke-width:1.8; stroke-linecap:round; stroke-linejoin:round; }
-  .kick{ font-size:12px; color:var(--lime); font-weight:700; letter-spacing:1.5px; text-transform:uppercase; margin-bottom:10px; }
-  .ttl{ font-size:25px; font-weight:800; line-height:1.2; margin-bottom:12px; }
-  .sub{ font-size:15.5px; color:var(--mut); line-height:1.6; max-width:330px; }
-  .foot{ display:flex; align-items:center; justify-content:space-between; margin-top:18px; }
-  .hint{ font-size:12.5px; color:var(--mut); }
-  .nav{ display:flex; gap:8px; }
-  .nav button{ width:46px; height:46px; border-radius:50%; border:1px solid var(--line); background:var(--card2); color:var(--txt); font-size:20px; display:flex; align-items:center; justify-content:center; cursor:pointer; }
-  .nav button:active{ transform:scale(.94); }
-  .play{ background:var(--lime)!important; color:#0A0E12!important; border-color:var(--lime)!important; }
-  .end{ font-size:13px; color:var(--mut); text-align:center; margin-top:16px; }
+  body{ background:radial-gradient(1200px 600px at 50% -10%, #11315a 0%, var(--bg) 55%); color:var(--txt);
+        font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif; line-height:1.5; }
+  .wrap{ max-width:900px; margin:0 auto; padding:26px 18px 50px; }
+
+  .top{ display:flex; align-items:center; gap:12px; margin-bottom:34px; }
+  .logo{ width:44px; height:44px; border-radius:12px; background:var(--cyan); color:#06202b; display:flex; align-items:center; justify-content:center; font-weight:800; font-size:18px; }
+  .top b{ font-size:17px; font-weight:700; letter-spacing:.2px; }
+  .top span{ display:block; font-size:12.5px; color:var(--cyan); font-weight:600; }
+
+  .hero{ text-align:center; padding:14px 6px 30px; }
+  .pill{ display:inline-block; font-size:12px; font-weight:700; letter-spacing:1.5px; text-transform:uppercase; color:var(--cyan); background:var(--cyan-soft); border:1px solid #16485a; padding:6px 14px; border-radius:999px; margin-bottom:18px; }
+  .hero h1{ font-size:34px; font-weight:800; line-height:1.15; margin-bottom:14px; }
+  .hero h1 em{ color:var(--cyan); font-style:normal; }
+  .hero p{ font-size:16px; color:var(--mut); max-width:520px; margin:0 auto; }
+
+  .grid{ display:flex; flex-direction:column; gap:20px; margin-top:16px; }
+  .feat{ background:linear-gradient(180deg, var(--card), var(--bg2)); border:1px solid var(--line); border-radius:22px; padding:22px; display:flex; gap:22px; align-items:center; }
+  .feat:nth-child(even){ flex-direction:row-reverse; }
+  .feat .body{ flex:1; }
+  .num{ font-size:12px; font-weight:700; color:var(--cyan); letter-spacing:1px; }
+  .feat h3{ font-size:21px; font-weight:800; margin:6px 0 9px; }
+  .feat p{ font-size:14.5px; color:var(--mut); line-height:1.6; }
+
+  .phone{ flex:0 0 190px; width:190px; height:390px; background:#060f1c; border:8px solid #060f1c; border-radius:34px; box-shadow:0 10px 40px rgba(0,0,0,.45), inset 0 0 0 1px var(--line); position:relative; overflow:hidden; display:flex; align-items:center; justify-content:center; }
+  .phone .notch{ position:absolute; top:8px; left:50%; transform:translateX(-50%); width:70px; height:16px; background:#060f1c; border-radius:0 0 12px 12px; z-index:3; }
+  .phone img{ width:100%; height:100%; object-fit:cover; object-position:top center; display:block; }
+  .ph-empty{ width:100%; height:100%; background:linear-gradient(180deg,#0e2237,#0a1b2c); display:flex; flex-direction:column; align-items:center; justify-content:center; gap:14px; color:var(--cyan); }
+  .ph-empty svg{ width:52px; height:52px; stroke:var(--cyan); fill:none; stroke-width:1.7; stroke-linecap:round; stroke-linejoin:round; }
+  .ph-empty small{ color:var(--mut); font-size:11.5px; letter-spacing:.5px; }
+
+  .foot{ text-align:center; margin-top:40px; color:var(--mut); font-size:13px; }
+  .foot b{ color:var(--txt); }
+
+  @media(max-width:640px){
+    .hero h1{ font-size:28px; }
+    .feat, .feat:nth-child(even){ flex-direction:column; text-align:center; }
+    .feat .body{ order:2; }
+    .phone{ order:1; flex-basis:auto; width:170px; height:350px; }
+    .feat p{ max-width:360px; margin:0 auto; }
+  }
 </style>
 </head>
 <body>
 <div class="wrap">
   <div class="top">
     <div class="logo">EB</div>
-    <div><b>EB Mobile</b><span>Novedades · versión 1.47</span></div>
+    <div><b>EB Mobile</b><span>NOVEDADES · v1.47</span></div>
   </div>
-  <div class="bars" id="bars"></div>
-  <div class="stage" id="stage" onclick="next()">
-    <div class="ic" id="ic"></div>
-    <div class="kick" id="kick"></div>
-    <div class="ttl" id="ttl"></div>
-    <div class="sub" id="sub"></div>
+
+  <div class="hero">
+    <div class="pill">Actualización de diciembre</div>
+    <h1>Tu app de ventas,<br><em>más rápida y confiable</em></h1>
+    <p>7 mejoras nuevas para vender, cobrar y reportar desde el celular — incluso sin señal. Se actualizó sola al abrir la app.</p>
   </div>
+
+  <div class="grid" id="grid"></div>
+
   <div class="foot">
-    <div class="hint">Toca la tarjeta para avanzar</div>
-    <div class="nav">
-      <button onclick="prev();event.stopPropagation()" aria-label="Anterior">‹</button>
-      <button class="play" id="play" onclick="toggle();event.stopPropagation()" aria-label="Pausar">⏸</button>
-      <button onclick="next();event.stopPropagation()" aria-label="Siguiente">›</button>
-    </div>
+    <b>Celucenter</b> · app de vendedores<br>
+    ¿Dudas o ideas? Avísale a Eduardo.
   </div>
-  <div class="end">Celucenter · app de vendedores</div>
 </div>
+
 <script>
-var I={
+var IC={
  barcode:'<rect x="3" y="5" width="18" height="14" rx="2"/><path d="M7 9v6M10 9v6M13 9v6M17 9v6"/>',
  sign:'<path d="M3 17c3 0 3-9 6-9s2 7 5 7 3-3 6-3"/><path d="M3 21h18"/>',
  cloud:'<path d="M7 18a4 4 0 0 1 0-8 5 5 0 0 1 9.5-1.5A3.5 3.5 0 0 1 18 18"/><path d="M12 13v7M9 17l3 3 3-3"/>',
@@ -66,37 +85,26 @@ var I={
  wa:'<path d="M3 21l1.6-4A8 8 0 1 1 8 19.4z"/><path d="M8.5 8.5c-.3 2 1.3 4.2 3 5.5 1 .7 2 1 2.8.4l.8-.7-1.8-1.6-1 .5c-.9-.5-1.6-1.2-2-2.1l.6-.9-1.5-1.8z"/>'
 };
 var S=[
- {ic:'barcode',k:'Más rápido',t:'Escanear IMEI con la cámara',s:'En Devoluciones y Dev de Consigna: apunta al código de barras y el IMEI se captura solo, sin teclear.'},
- {ic:'sign',k:'Formal',t:'Acta en PDF con firma',s:'Genera el acta de devolución en PDF y el cliente firma con el dedo en la pantalla. Lista para compartir.'},
- {ic:'cloud',k:'Sin señal',t:'Modo sin internet',s:'Si no hay señal, el abono con su foto se guarda en el teléfono y se sube solo al volver la red. Ya no se pierde nada.'},
- {ic:'ai',k:'Inteligente',t:'Leer comprobante con IA',s:'Toma la foto del comprobante y la IA llena solo el monto, la fecha, el banco y la referencia.'},
- {ic:'gauge',k:'Tu avance',t:'Mi tablero',s:'Tus chips contra la meta, tus visitas de hoy y de la semana, y tu comisión del mes, todo en un lugar.'},
- {ic:'bell',k:'Al instante',t:'Avisos push',s:'Notificaciones inmediatas de pagos y subidas, sin tener que abrir la app para enterarte.'},
- {ic:'wa',k:'Compartir',t:'Enviar por WhatsApp',s:'Botón verde en remisiones y en la ficha del cliente para mandar el PDF directo por WhatsApp.'}
+ {ic:'barcode',img:'shots/imei.png',t:'Escanear IMEI con la cámara',s:'En Devoluciones y Dev de Consigna: apunta al código de barras y el IMEI se captura solo, sin teclear ni equivocarte.'},
+ {ic:'sign',img:'shots/acta.png',t:'Acta en PDF con firma',s:'Genera el acta de devolución en PDF y el cliente firma con el dedo en la pantalla. Queda el documento listo para compartir.'},
+ {ic:'cloud',img:'shots/offline.png',t:'Modo sin internet',s:'Sin señal, el abono y su foto se guardan en el teléfono y se suben solos cuando vuelve la red. Ya no se pierde nada.'},
+ {ic:'ai',img:'shots/ia.png',t:'Leer comprobante con IA',s:'Toma la foto del comprobante y la inteligencia artificial llena sola el monto, la fecha, el banco y la referencia.'},
+ {ic:'gauge',img:'shots/tablero.png',t:'Mi tablero',s:'Tus chips contra la meta, tus visitas de hoy y de la semana, y tu comisión del mes — todo en una sola pantalla.'},
+ {ic:'bell',img:'shots/push.png',t:'Avisos al instante',s:'Notificaciones de pagos y subidas en el momento, sin tener que abrir la app para enterarte.'},
+ {ic:'wa',img:'shots/wa.png',t:'Compartir por WhatsApp',s:'Botón directo en remisiones y en la ficha del cliente para mandar el PDF por WhatsApp en un toque.'}
 ];
-var i=0,playing=true,prog=0,DUR=4200,TK=50;
-var bars=document.getElementById('bars');
-S.forEach(function(){var d=document.createElement('i');d.innerHTML='<b></b>';bars.appendChild(d);});
-var fills=[].map.call(bars.children,function(e){return e.firstChild;});
-function render(){
- var s=S[i];
- document.getElementById('ic').innerHTML='<svg viewBox="0 0 24 24">'+I[s.ic]+'</svg>';
- document.getElementById('kick').textContent=s.k;
- document.getElementById('ttl').textContent=s.t;
- document.getElementById('sub').textContent=s.s;
- fills.forEach(function(f,k){ f.style.width = k<i?'100%':(k===i?'0%':'0%'); });
-}
-function go(n){ i=((n%S.length)+S.length)%S.length; prog=0; render(); }
-function next(){ go(i+1); }
-function prev(){ go(i-1); }
-function toggle(){ playing=!playing; document.getElementById('play').textContent=playing?'⏸':'▶'; }
-render();
-setInterval(function(){
- if(!playing) return;
- prog+=TK;
- fills[i].style.width=Math.min(100,(prog/DUR)*100)+'%';
- if(prog>=DUR) next();
-},TK);
+var g=document.getElementById('grid');
+S.forEach(function(f,i){
+ var el=document.createElement('div'); el.className='feat';
+ el.innerHTML =
+  '<div class="phone"><div class="notch"></div>'+
+    '<img src="'+f.img+'" alt="'+f.t+'" onerror="this.style.display=\'none\';this.nextElementSibling.style.display=\'flex\';">'+
+    '<div class="ph-empty" style="display:none"><svg viewBox="0 0 24 24">'+IC[f.ic]+'</svg><small>VISTA PREVIA</small></div>'+
+  '</div>'+
+  '<div class="body"><div class="num">NOVEDAD '+(i+1)+' / '+S.length+'</div>'+
+    '<h3>'+f.t+'</h3><p>'+f.s+'</p></div>';
+ g.appendChild(el);
+});
 </script>
 </body>
 </html>
