@@ -1,4 +1,6 @@
 ﻿Fecha,Hora,Vendedor,Cliente,Municipio,Estado,Telcel,AT&T,Unefon,Bait,Chips,Tipo,Contacto,Lat,Lng,Nota
+2026-12-14,19:59,Antonio Arias,Papelería Violetita 2,Zinapecuaro,Michoacán,0,0,0,0,0,nuevo,,19.8589212,-100.8262763,
+2026-12-14,19:26,Antonio Arias,Muebles Michoacán,Zinapecuaro,Michoacán,0,0,0,0,0,nuevo,,19.8586817,-100.8275405,
 2026-12-14,19:01,Antonio Arias,Papelería Rosita,Zinapecuaro,Michoacán,0,0,0,0,0,nuevo,,19.8586331,-100.8255049,No le interesa
 2026-12-14,18:37,Antonio Arias,Tienda Zina 1,Zinapecuaro,Michoacán,10,0,0,10,20,existente,Georgina,19.8582514,-100.8255263,
 2026-12-12,19:15,Antonio Arias,Papelería Matías,Morelia,Michoacán,0,2,5,4,11,existente,José,19.7089143,-101.1741483,
@@ -997,4 +999,3 @@
 2026-07-30,17:27,Antonio Arias,Servitec Alex,,,10,0,0,25,35,existente,Alejandro Rivera,,,
 2026-07-25,16:51,Juan Carlos Castro,Hericell,Tepic,Nayarit,0,0,0,0,0,existente,Juan castro Bañuelos,21.5055868,-104.8976256,
 2026-07-25,15:28,Eduardo,Prueba,,,2,2,2,3,9,nuevo,Prueba 2,20.6148737,-103.3849815,Prospecto Payohone
-2026-07-23,20:51,Eduardo,PRUEBA,,,1,1,1,1,4,nuevo,Eduardo B,,,Prueba
