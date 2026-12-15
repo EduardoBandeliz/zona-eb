@@ -1,4 +1,7 @@
 ﻿Fecha,Hora,Vendedor,Cliente,Municipio,Estado,Telcel,AT&T,Unefon,Bait,Chips,Tipo,Contacto,Lat,Lng,Nota
+2026-12-15,19:47,Antonio Arias,Tienda AT&T,,,0,0,0,0,0,existente,,19.6491175,-101.2385481,Probablemente
+2026-12-15,19:23,Antonio Arias,Tec Line,,,0,0,0,0,0,nuevo,,19.6433149,-101.2354167,
+2026-12-15,19:10,Antonio Arias,Reparación,,,0,0,0,0,0,existente,,19.6473498,-101.234594,Según maps había una de reparación
 2026-12-15,18:00,Antonio Arias,Ten movil,,,0,0,0,0,0,existente,,19.6491622,-101.2379793,
 2026-12-15,17:49,Antonio Arias,Telcel T. Morelos,,,10,0,10,10,30,existente,,19.6491429,-101.2389766,
 2026-12-15,17:33,Antonio Arias,Telcel T. Morelos,,,0,0,0,0,0,existente,Areli,19.6491429,-101.2389766,
@@ -996,6 +999,3 @@
 2026-08-07,22:38,Antonio Arias,Fer Electronics valla,Morelia,Michoacán,10,0,0,0,10,existente,,19.7018659,-101.1909988,
 2026-08-07,22:29,Antonio Arias,Fer Electronics Sta. María,Morelia,Michoacán,10,0,0,0,10,existente,,19.7012823,-101.1878663,
 2026-08-07,19:47,Antonio Arias,Electrónica valle,Morelia,Michoacán,0,0,0,0,0,existente,,19.6947804,-101.1878118,"Ya les traen, se los venden pero igual no me permitió dejarle porque aún tenía varios"
-2026-08-07,19:30,Antonio Arias,Cómpramelo Morelia,Morelia,Michoacán,0,0,0,0,0,existente,,19.6970065,-101.18718,
-2026-08-04,01:25,Antonio Arias,Fer Electronics ruta,,,30,0,0,0,30,nuevo,Carlos Oviedo,,,
-2026-08-04,01:25,Antonio Arias,Fer Electronics 42,,,20,0,0,0,20,existente,Ronaldo González,,,
