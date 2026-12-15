@@ -1,4 +1,7 @@
 ﻿Fecha,Hora,Vendedor,Cliente,Municipio,Estado,Telcel,AT&T,Unefon,Bait,Chips,Tipo,Contacto,Lat,Lng,Nota
+2026-12-15,18:00,Antonio Arias,Ten movil,,,0,0,0,0,0,existente,,19.6491622,-101.2379793,
+2026-12-15,17:49,Antonio Arias,Telcel T. Morelos,,,10,0,10,10,30,existente,,19.6491429,-101.2389766,
+2026-12-15,17:33,Antonio Arias,Telcel T. Morelos,,,0,0,0,0,0,existente,Areli,19.6491429,-101.2389766,
 2026-12-14,23:02,Antonio Arias,Reparación celular,Zinapecuaro,Michoacán,10,0,5,5,20,existente,Roberto Zina,19.8596125,-100.8307235,
 2026-12-14,22:01,Antonio Arias,Ciber,Zinapecuaro,Michoacán,0,0,0,0,0,existente,,19.8594461,-100.8299069,
 2026-12-14,21:52,Antonio Arias,Technocopy,Zinapecuaro,Michoacán,0,0,0,0,0,nuevo,,19.8593871,-100.8291852,No le interesa
@@ -996,6 +999,3 @@
 2026-08-07,19:30,Antonio Arias,Cómpramelo Morelia,Morelia,Michoacán,0,0,0,0,0,existente,,19.6970065,-101.18718,
 2026-08-04,01:25,Antonio Arias,Fer Electronics ruta,,,30,0,0,0,30,nuevo,Carlos Oviedo,,,
 2026-08-04,01:25,Antonio Arias,Fer Electronics 42,,,20,0,0,0,20,existente,Ronaldo González,,,
-2026-08-03,19:03,Antonio Arias,Miguelitos cell,,,20,10,10,5,45,nuevo,Miguel García,,,
-2026-08-01,22:51,Antonio Arias,Tech Shop,,,0,10,10,0,20,existente,Romualdo Flores,,,
-2026-08-01,00:30,Antonio Arias,Reparación de celulares Prados,,,20,10,10,5,45,nuevo,Alex Ochoa,,,
