@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>EB Mobile · Novedades v1.47</title>
+<title>EB Mobile · Novedades</title>
 <style>
   :root{
     --bg:#0A1628; --bg2:#0D1D33; --card:#102641; --line:#1E3A5C;
@@ -51,11 +51,11 @@
 </head>
 <body>
 <div class="wrap">
-  <div class="top"><div class="logo">EB</div><div><b>EB Mobile</b><span>NOVEDADES · v1.47</span></div></div>
+  <div class="top"><div class="logo">EB</div><div><b>EB Mobile</b><span>NOVEDADES</span></div></div>
   <div class="hero">
-    <div class="pill">Actualización de diciembre</div>
-    <h1>Tu app de ventas,<br><em>más rápida y confiable</em></h1>
-    <p>7 mejoras nuevas para vender, cobrar y reportar desde el celular — incluso sin señal. Se actualizó sola al abrir la app.</p>
+    <div class="pill">Nuevo · Garantías</div>
+    <h1>Ahora recibes<br><em>garantías desde la app</em></h1>
+    <p>Registra un equipo con falla con fotos, video y accesorios, y entrégale al cliente un PDF con folio al instante. Más todas las mejoras de diciembre. Se actualiza sola al abrir la app.</p>
   </div>
   <div class="grid" id="grid"></div>
   <div class="foot"><b>Celucenter</b> · app de vendedores<br>¿Dudas o ideas? Avísale a Eduardo.</div>
@@ -63,6 +63,22 @@
 
 <script>
 var SCR = {
+ garantias:
+  '<div class="scr">'+
+   '<div class="hd" style="background:#C21F2E"><svg class="ico" viewBox="0 0 24 24" style="stroke:#fff;width:15px;height:15px"><path d="M12 3l7 3v5c0 4.5-3 8-7 10-4-2-7-5.5-7-10V6z"/><path d="M9 12l2 2 4-4"/></svg>Garantías</div>'+
+   '<div class="bd">'+
+     '<div class="c"><div class="lbl">Cliente</div><div class="val">Abarrotes La Esquina</div></div>'+
+     '<div class="c"><div class="lbl">IMEI</div><div class="val" style="font-size:12px;letter-spacing:.5px">356938 0352 9647 1</div></div>'+
+     '<div class="lbl" style="margin-top:2px">Evidencia (obligatoria)</div>'+
+     '<div style="display:flex;gap:6px">'+
+       '<div style="flex:1;position:relative;height:50px;background:#151C27;border:1px solid #223042;border-radius:9px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px"><svg class="ico" viewBox="0 0 24 24" style="stroke:#F2B8BE;width:16px;height:16px"><rect x="6" y="2" width="12" height="20" rx="2"/><line x1="10" y1="19" x2="14" y2="19"/></svg><span style="font-size:7px;color:#8597AB">Frontal</span><span style="position:absolute;top:4px;right:4px;width:13px;height:13px;border-radius:50%;background:#0E9F6E;color:#fff;font-size:8px;display:flex;align-items:center;justify-content:center">✓</span></div>'+
+       '<div style="flex:1;position:relative;height:50px;background:#151C27;border:1px solid #223042;border-radius:9px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px"><svg class="ico" viewBox="0 0 24 24" style="stroke:#F2B8BE;width:16px;height:16px"><rect x="4" y="4" width="16" height="16" rx="3"/><circle cx="12" cy="12" r="3"/></svg><span style="font-size:7px;color:#8597AB">Trasera</span><span style="position:absolute;top:4px;right:4px;width:13px;height:13px;border-radius:50%;background:#0E9F6E;color:#fff;font-size:8px;display:flex;align-items:center;justify-content:center">✓</span></div>'+
+       '<div style="flex:1;position:relative;height:50px;background:#151C27;border:1px solid #223042;border-radius:9px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px"><svg class="ico" viewBox="0 0 24 24" style="stroke:#F2B8BE;width:16px;height:16px"><path d="M15 10l5-3v10l-5-3z"/><rect x="3" y="6" width="12" height="12" rx="2"/></svg><span style="font-size:7px;color:#8597AB">Video falla</span><span style="position:absolute;top:4px;right:4px;width:13px;height:13px;border-radius:50%;background:#0E9F6E;color:#fff;font-size:8px;display:flex;align-items:center;justify-content:center">✓</span></div>'+
+     '</div>'+
+     '<div class="c" style="display:flex;justify-content:space-between;align-items:center;padding:7px 10px"><div style="font-size:9.5px;font-weight:700">¿Incluye accesorios?</div><div style="width:30px;height:17px;border-radius:999px;background:#C21F2E;position:relative"><div style="position:absolute;top:1.5px;right:1.5px;width:14px;height:14px;border-radius:50%;background:#fff"></div></div></div>'+
+     '<div class="btn" style="background:#C21F2E;display:flex;align-items:center;justify-content:center;gap:5px"><svg class="ico" viewBox="0 0 24 24" style="stroke:#fff;width:13px;height:13px"><path d="M12 3l7 3v5c0 4.5-3 8-7 10-4-2-7-5.5-7-10V6z"/></svg>Registrar y generar PDF</div>'+
+   '</div>'+
+  '</div>',
  imei:
   '<div class="scr" style="background:#060a10">'+
    '<div class="hd" style="background:#0E7490">Escanear IMEI</div>'+
@@ -151,6 +167,7 @@ var SCR = {
   '</div>'
 };
 var S=[
+ {k:'garantias',t:'Garantías desde la app',s:'Recibe un equipo con falla: foto frontal, foto trasera y un video breve de la falla (obligatorios), más los accesorios si los trae. Capturas el IMEI y el cliente, y la app genera un PDF con folio para dárselo al cliente cuando venga a recogerlo. El aviso le llega al instante a administración.'},
  {k:'imei',t:'Escanear IMEI con la cámara',s:'En Devoluciones y Dev de Consigna: apunta al código de barras y el IMEI se captura solo, sin teclear ni equivocarte.'},
  {k:'acta',t:'Acta en PDF con firma',s:'Genera el acta de devolución en PDF y el cliente firma con el dedo en la pantalla. Queda el documento listo para compartir.'},
  {k:'offline',t:'Modo sin internet',s:'Sin señal, el abono y su foto se guardan en el teléfono y se suben solos cuando vuelve la red. Ya no se pierde nada.'},
