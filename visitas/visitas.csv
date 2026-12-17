@@ -1,4 +1,6 @@
 ﻿Fecha,Hora,Vendedor,Cliente,Municipio,Estado,Telcel,AT&T,Unefon,Bait,Chips,Tipo,Contacto,Lat,Lng,Nota
+2026-12-16,23:05,Antonio Arias,Pingűi Cell,Morelia,Michoacán,0,0,0,0,0,existente,,19.731411,-101.199526,Cobro teléfono
+2026-12-16,23:05,Antonio Arias,Tecno León,,,0,0,0,0,0,nuevo,,19.9664289,-101.1410448,
 2026-12-16,18:39,Antonio Arias,Tecnocell,,,0,0,0,0,0,nuevo,Martin,19.9710049,-101.1401741,
 2026-12-16,18:33,Antonio Arias,Telcel Cuitzeo 1,,,0,0,0,0,0,nuevo,,19.970665,-101.1394659,Me dieron la ubicación del principal
 2026-12-16,18:30,Antonio Arias,Ciber VIP,,,0,0,0,0,0,nuevo,,19.9710812,-101.140051,Bien desconfiado el don
@@ -997,5 +999,3 @@
 2026-08-10,22:50,Antonio Arias,El torbellino,,,0,0,0,0,0,existente,,,,No está el dueño paso mañana
 2026-08-10,19:16,Antonio Arias,Mon Cel,,,40,20,10,0,70,nuevo,José Mondragón,,,
 2026-08-10,17:18,Antonio Arias,C Glass pro,Morelia,Michoacán,0,0,0,0,0,existente,,19.6933036,-101.1878527,no me pudieron dar información porque no está el dueño pero me dio la dirección de su negocio principal
-2026-08-10,17:16,Antonio Arias,Alta tecnología,Morelia,Michoacán,0,0,0,0,0,existente,,19.6936763,-101.187858,No le funciona chips no telefonía
-2026-08-10,17:07,Antonio Arias,Electrónica valle,Morelia,Michoacán,0,0,0,0,0,existente,,19.6951429,-101.1878071,Volví a pasar ahora con el dueño y dice que no la telefonía le ha servido aquí
