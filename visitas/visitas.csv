@@ -1,4 +1,7 @@
 ﻿Fecha,Hora,Vendedor,Cliente,Municipio,Estado,Telcel,AT&T,Unefon,Bait,Chips,Tipo,Contacto,Lat,Lng,Nota
+2026-12-17,22:53,Antonio Arias,Compu Alex,Morelia,Michoacán,0,0,0,0,0,existente,,19.709609,-101.178065,
+2026-12-17,22:44,Antonio Arias,Rep Man,Morelia,Michoacán,10,0,0,0,10,existente,,19.7112852,-101.1753347,
+2026-12-17,22:37,Antonio Arias,Rep Man,Morelia,Michoacán,0,0,0,0,0,existente,,19.7112852,-101.1753347,
 2026-12-17,18:19,Antonio Arias,Chips independencia,Morelia,Michoacán,0,0,0,0,0,existente,,19.6958923,-101.189101,
 2026-12-17,17:54,Antonio Arias,Mitel,Morelia,Michoacán,0,0,0,0,0,existente,,19.695958,-101.1896703,
 2026-12-17,17:51,Antonio Arias,Levy,Morelia,Michoacán,0,0,0,0,0,existente,,19.6957459,-101.1903161,Regreso
@@ -996,6 +999,3 @@
 2026-08-11,17:58,Juan Carlos Castro,Funda móvil,Tepic,Nayarit,0,0,0,0,0,nuevo,Paola,21.5107723,-104.8960039,
 2026-08-11,17:50,Juan Carlos Castro,Tecnopro7,Tepic,Nayarit,0,0,0,0,0,existente,Omar,21.5118287,-104.8954746,
 2026-08-11,17:36,Juan Carlos Castro,Rubio cel,Tepic,Nayarit,0,0,0,0,0,existente,Luis rubio,21.5141256,-104.8939774,
-2026-08-11,17:32,Juan Carlos Castro,Rubio c l,Tepic,Nayarit,0,0,0,0,0,existente,Luis rubio,21.5140892,-104.8939095,
-2026-08-11,17:20,Juan Carlos Castro,Cojak,Tepic,Nayarit,0,0,0,0,0,existente,Cojak,21.5129926,-104.893712,
-2026-08-11,17:08,Juan Carlos Castro,Kandy García,Tepic,Nayarit,0,0,0,0,0,existente,Kandy García,21.5129616,-104.8921209,
