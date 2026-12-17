@@ -1,4 +1,7 @@
 ﻿Fecha,Hora,Vendedor,Cliente,Municipio,Estado,Telcel,AT&T,Unefon,Bait,Chips,Tipo,Contacto,Lat,Lng,Nota
+2026-12-17,17:54,Antonio Arias,Mitel,Morelia,Michoacán,0,0,0,0,0,existente,,19.695958,-101.1896703,
+2026-12-17,17:51,Antonio Arias,Levy,Morelia,Michoacán,0,0,0,0,0,existente,,19.6957459,-101.1903161,Regreso
+2026-12-17,17:46,Antonio Arias,Telcel,Morelia,Michoacán,0,0,0,0,0,existente,,19.6958992,-101.19178,
 2026-12-16,23:05,Antonio Arias,Pingűi Cell,Morelia,Michoacán,0,0,0,0,0,existente,,19.731411,-101.199526,Cobro teléfono
 2026-12-16,23:05,Antonio Arias,Tecno León,,,0,0,0,0,0,nuevo,,19.9664289,-101.1410448,
 2026-12-16,18:39,Antonio Arias,Tecnocell,,,0,0,0,0,0,nuevo,Martin,19.9710049,-101.1401741,
@@ -996,6 +999,3 @@
 2026-08-11,17:20,Juan Carlos Castro,Cojak,Tepic,Nayarit,0,0,0,0,0,existente,Cojak,21.5129926,-104.893712,
 2026-08-11,17:08,Juan Carlos Castro,Kandy García,Tepic,Nayarit,0,0,0,0,0,existente,Kandy García,21.5129616,-104.8921209,
 2026-08-11,16:57,Juan Carlos Castro,Yetcet,Tepic,Nayarit,0,0,0,0,0,existente,,21.5134748,-104.8922417,
-2026-08-10,22:50,Antonio Arias,El torbellino,,,0,0,0,0,0,existente,,,,No está el dueño paso mañana
-2026-08-10,19:16,Antonio Arias,Mon Cel,,,40,20,10,0,70,nuevo,José Mondragón,,,
-2026-08-10,17:18,Antonio Arias,C Glass pro,Morelia,Michoacán,0,0,0,0,0,existente,,19.6933036,-101.1878527,no me pudieron dar información porque no está el dueño pero me dio la dirección de su negocio principal
