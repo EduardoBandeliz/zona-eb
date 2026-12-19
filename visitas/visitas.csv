@@ -1,4 +1,7 @@
 ﻿Fecha,Hora,Vendedor,Cliente,Municipio,Estado,Telcel,AT&T,Unefon,Bait,Chips,Tipo,Contacto,Lat,Lng,Nota
+2026-12-19,18:14,Antonio Arias,Chips lázaro,Morelia,Michoacán,10,0,5,5,20,nuevo,,19.6958998,-101.1901372,
+2026-12-19,18:06,Antonio Arias,Telcel,Morelia,Michoacán,0,0,0,5,5,existente,,19.6958992,-101.19178,
+2026-12-19,18:03,Antonio Arias,Telcel,Morelia,Michoacán,0,0,0,0,0,existente,,19.6958992,-101.19178,
 2026-12-18,22:27,Antonio Arias,Papelería,,,0,0,0,0,0,existente,,19.9611544,-101.0733776,No sé encuentra la dueña
 2026-12-18,22:25,Antonio Arias,Tienda San Agustín,,,0,0,0,0,0,nuevo,,19.9614618,-101.0727018,No les interesa
 2026-12-18,22:00,Antonio Arias,Gasparin,,,0,0,0,0,0,nuevo,,19.9637522,-101.073997,No sé encuentra el dueño
@@ -996,6 +999,3 @@
 2026-08-12,18:40,Juan Carlos Castro,Mikacell,Compostela,Nayarit,0,0,0,0,0,nuevo,Melany,21.2354893,-104.9006227,
 2026-08-12,18:00,Juan Carlos Castro,Tech point,Compostela,Nayarit,0,0,0,0,0,nuevo,Sin nombre,21.2385218,-104.9000293,
 2026-08-12,17:55,Antonio Arias,Pingüi Cell,Morelia,Michoacán,0,0,0,0,0,existente,Pablo Huerta,19.7315707,-101.1995072,
-2026-08-12,17:21,Juan Carlos Castro,Novedades esmeralda,Compostela,Nayarit,0,0,0,0,0,nuevo,Esmeralda,21.239135,-104.8999426,
-2026-08-12,17:15,Juan Carlos Castro,Telcel,Compostela,Nayarit,0,0,0,0,0,nuevo,Mio movil,21.2388102,-104.9007923,
-2026-08-11,22:38,Antonio Arias,Papelería Abasolo,Morelia,Michoacán,0,0,0,0,0,existente,,19.7004607,-101.1942099,Les ofrecí más chips pero me dijeron que por el momento no
