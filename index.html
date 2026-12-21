@@ -60,6 +60,22 @@ background:radial-gradient(closest-side,rgba(46,125,246,.5),transparent)}
 @keyframes sonar{0%{box-shadow:0 0 0 0 rgba(46,125,246,.45)}100%{box-shadow:0 0 0 26px rgba(46,125,246,0)}}
 .pin.v.sel .ripple{animation:sonarR 1.5s ease-out infinite}
 @keyframes sonarR{0%{box-shadow:0 0 0 0 rgba(229,50,45,.45)}100%{box-shadow:0 0 0 26px rgba(229,50,45,0)}}
+/* revisita: visitado hace más de REVISITA_DIAS */
+.pin.rv .head{border-color:#EAB308;box-shadow:0 4px 8px rgba(234,179,8,.4)}
+.pin.rv .head:after{border-color:#EAB308}
+.pin.rv .head svg{fill:#EAB308}
+.pin.rv .ripple{background:radial-gradient(closest-side,rgba(234,179,8,.5),transparent)}
+/* insignia comercial (consigna / sucursal / cliente) */
+.pin .badge{position:absolute;top:-5px;right:-2px;width:14px;height:14px;border-radius:50%;border:2px solid #fff;box-shadow:0 1px 4px rgba(0,0,0,.35);z-index:3}
+#cCom{display:none;margin-top:10px;border-top:1px dashed #e3e9f1;padding-top:9px}
+.comrow{display:flex;align-items:flex-start;gap:8px;font-size:12.5px;line-height:1.35;margin-bottom:6px;color:var(--ink)}
+.comrow i{flex:none;width:10px;height:10px;border-radius:50%;margin-top:3px}
+.comrow b{font-weight:800}
+.comrow small{display:block;color:var(--mut);font-size:12px}
+.ley{display:flex;flex-wrap:wrap;gap:7px 13px;width:100%;font-size:12px;font-weight:700;color:#475467;padding:2px 2px 0}
+.ley span{display:inline-flex;align-items:center;gap:5px}
+.ley i{width:10px;height:10px;border-radius:50%;display:inline-block}
+.ley i.ring{background:#fff;border:3px solid}
 .yo{width:18px;height:18px;border-radius:50%;background:#2E7DF6;border:3px solid #fff;box-shadow:0 0 0 4px rgba(46,125,246,.3)}
 /* ---- tarjeta ---- */
 #card{position:absolute;z-index:1200;left:14px;right:14px;bottom:calc(112px + env(safe-area-inset-bottom));background:#fff;border-radius:20px;
@@ -77,7 +93,7 @@ background:linear-gradient(135deg,#eaf1ff,#eee9ff)}
 .cmeta{display:flex;align-items:center;gap:6px;color:var(--mut);font-size:13px;margin-top:5px}
 .cmeta svg{width:14px;height:14px;fill:none;stroke:var(--mut);stroke-width:2}
 .cstat{display:flex;align-items:center;gap:7px;font-size:14px;font-weight:700;margin-top:7px}
-.sdot{width:11px;height:11px;border-radius:50%}.sdot.a{background:var(--azul)}.sdot.r{background:var(--rojo)}
+.sdot{width:11px;height:11px;border-radius:50%}.sdot.a{background:var(--azul)}.sdot.r{background:var(--rojo)}.sdot.y{background:#EAB308}
 .tipo{display:none;align-items:center;gap:6px;font-size:12.5px;font-weight:800;padding:6px 11px;border-radius:999px;margin-top:10px}
 .tipo svg{width:15px;height:15px;fill:currentColor}
 .tipo.pj{background:#ecfdf5;color:#047857;border:1px solid #b7ebd6}
@@ -120,6 +136,7 @@ display:flex;box-shadow:0 12px 34px rgba(11,27,59,.14);overflow:hidden}
 box-shadow:0 4px 16px rgba(11,27,59,.07);cursor:pointer}
 .litem .lic{width:40px;height:40px;border-radius:11px;flex:none;display:flex;align-items:center;justify-content:center;background:#eaf1ff}
 .litem .lic.v{background:#fdeceb}.litem .lic svg{width:18px;height:18px;fill:var(--azul)}.litem .lic.v svg{fill:var(--rojo)}
+.litem .lic.rv{background:#fef7e0}.litem .lic.rv svg{fill:#EAB308}
 .litem .lb{flex:1;min-width:0}.litem .lb b{font-size:14.5px;font-weight:800;display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .litem .lb small{color:var(--mut);font-size:12.5px}
 .litem .lgo{color:var(--eb);font-weight:800;font-size:13px;white-space:nowrap}
@@ -149,6 +166,24 @@ z-index:2000;background:#eaf0f6;color:var(--eb);font-size:15px;font-weight:700}
   <span id='lblVend' class='lockchip'></span>
   <select id='fEstado'><option value=''>Todos los estados</option><option>Jalisco</option><option>Michoacán</option><option>Nayarit</option><option>Tepic / Nayarit</option></select>
   <select id='fVend'><option value=''>Todos los vendedores</option><option>Antonio Arias</option><option>Eduardo</option><option>Eduardo Bandeliz</option><option>Juan Carlos</option><option>Juan Carlos Castro</option></select>
+  <select id='fCom'>
+   <option value=''>Toda la situación</option>
+   <option value='pend'>Sin visitar</option>
+   <option value='rv'>Para revisita (+30 días)</option>
+   <option value='consigna' data-com='1'>Con consigna / saldo</option>
+   <option value='sucursal' data-com='1'>Sucursales PayJoy/PayPhone</option>
+   <option value='cliente' data-com='1'>Clientes</option>
+  </select>
+  <div class='ley' id='ley'>
+   <span><i style='background:#2E7DF6'></i>Sin visitar</span>
+   <span><i style='background:#E5322D'></i>Visitado</span>
+   <span><i style='background:#EAB308'></i>Revisita</span>
+   <span><i style='background:#F5821F'></i>Punto nuevo</span>
+   <span data-com='1'><i class='ring' style='border-color:#7C3AED'></i>Consigna</span>
+   <span data-com='1'><i class='ring' style='border-color:#BE123C'></i>Consigna +30 días</span>
+   <span data-com='1'><i class='ring' style='border-color:#12A26A'></i>Sucursal</span>
+   <span data-com='1'><i class='ring' style='border-color:#1E3A8A'></i>Cliente</span>
+  </div>
  </div>
 </div>
 <div id='map'></div>
@@ -168,6 +203,7 @@ z-index:2000;background:#eaf0f6;color:var(--eb);font-size:15px;font-weight:700}
    <div id='cTipo' class='tipo'></div>
   </div>
  </div>
+ <div id='cCom'></div>
  <div class='cact'>
   <a class='nav' id='cNav' target='_blank' rel='noopener'><svg viewBox='0 0 24 24'><path d='M3 11l18-8-8 18-2-8-8-2z'/></svg>Navegar</a>
   <button class='icbtn' id='cCopy'>⧉</button>
@@ -219,54 +255,111 @@ const $=function(id){return document.getElementById(id);};
 function hav(a,b){const R=6371000,t=Math.PI/180,dlat=(b[0]-a[0])*t,dlng=(b[1]-a[1])*t;
  const x=Math.sin(dlat/2)**2+Math.cos(a[0]*t)*Math.cos(b[0]*t)*Math.sin(dlng/2)**2;return 2*R*Math.asin(Math.min(1,Math.sqrt(x)));}
 function fmtDist(m){return m<1000?Math.round(m)+' m':(m/1000).toFixed(1)+' km';}
-function pinIcon(v,sel,t,nuevo){return L.divIcon({className:'',iconSize:[34,40],iconAnchor:[17,38],
- html:"<div class='pin "+(v?'v':'p')+(nuevo?' nuevo':'')+(sel?' sel':'')+"'>"+(sel?"<span class='ripple'></span>":"")+"<span class='head'>"+iconoDe(t)+"</span></div>"});}
-// Visitas en VIVO: la app (con la sesión del usuario) inyecta las visitas reales
-// y aquí se pintan de rojo al instante, sin esperar el rebuild del servidor.
-var VIS_LIVE=new Set();
+// ---- Revisita: un negocio visitado hace más de REVISITA_DIAS vuelve a marcarse (amarillo) ----
+const REVISITA_DIAS=30;
+function _ymd(d){return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0');}
+const HOY=_ymd(new Date());
+function diasDesde(f){var t=Date.parse(String(f).slice(0,10)+'T12:00:00');return isFinite(t)?Math.max(0,Math.floor((Date.now()-t)/864e5)):0;}
+// ---- Situación comercial: la inyecta la app con la sesión del usuario. NUNCA viene en este HTML. ----
+const COM_COLOR={consigna:'#7C3AED',vencida:'#BE123C',sucursal:'#12A26A',cliente:'#1E3A8A'};
+const COM_LBL={consigna:'Consigna',vencida:'Consigna +30 días',sucursal:'Sucursal',cliente:'Cliente'};
+const COM_PRIO={consigna:0,sucursal:1,cliente:2};
+var COM={};          // id de punto -> [items comerciales]
+var COM_EXTRA={};    // puntos creados para negocios comerciales que no están en el mapa
+function comClave(c){return c.tipo==='consigna'&&c.vencida?'vencida':c.tipo;}
+function comPrincipal(lst){return lst&&lst.length?lst[0]:null;}
+function comColor(lst){var c=comPrincipal(lst);return c?COM_COLOR[comClave(c)]:null;}
+function pinIcon(x,sel){var t=TP(x.p),cls=x.rv?'rv':(x.v?'v':'p'),cc=comColor(x.com);
+ return L.divIcon({className:'',iconSize:[34,40],iconAnchor:[17,38],
+ html:"<div class='pin "+cls+(x.p.nuevo?' nuevo':'')+(sel?' sel':'')+"'>"+(sel?"<span class='ripple'></span>":"")
+  +(cc?"<span class='badge' style='background:"+cc+"'></span>":"")+"<span class='head'>"+iconoDe(t)+"</span></div>"});}
+// Visitas en VIVO: la app (con la sesión del usuario) inyecta las visitas reales con su
+// fecha; aquí se pintan al instante y se calcula la revisita sin esperar el rebuild.
+var VIS_LIVE={};     // id de punto -> fecha 'YYYY-MM-DD' de la visita más reciente
 var GRID={};
-(function(){for(var i=0;i<PUNTOS.length;i++){var p=PUNTOS[i];var k=Math.round(p.lat/0.02)+','+Math.round(p.lng/0.02);(GRID[k]||(GRID[k]=[])).push(p);}})();
+function _grid(p){var k=Math.round(p.lat/0.02)+','+Math.round(p.lng/0.02);(GRID[k]||(GRID[k]=[])).push(p);}
+(function(){for(var i=0;i<PUNTOS.length;i++)_grid(PUNTOS[i]);})();
+function cercano(la,ln,radio){
+ var c0=Math.round(la/0.02),c1=Math.round(ln/0.02),best=null,dmin=radio;
+ for(var dj=-1;dj<=1;dj++)for(var dk=-1;dk<=1;dk++){
+  var cell=GRID[(c0+dj)+','+(c1+dk)];if(!cell)continue;
+  for(var m=0;m<cell.length;m++){var d=hav([la,ln],[cell[m].lat,cell[m].lng]);if(d<dmin){dmin=d;best=cell[m];}}
+ }
+ return best;
+}
 window.ebSetVisitas=function(arr){
  try{
   if(!arr||!arr.length)return;
   var cambio=false;
   for(var j=0;j<arr.length;j++){
    var la=+arr[j].lat,ln=+arr[j].lng;if(!isFinite(la)||!isFinite(ln))continue;
-   var c0=Math.round(la/0.02),c1=Math.round(ln/0.02),best=null,dmin=150;
-   for(var dj=-1;dj<=1;dj++)for(var dk=-1;dk<=1;dk++){
-    var cell=GRID[(c0+dj)+','+(c1+dk)];if(!cell)continue;
-    for(var m=0;m<cell.length;m++){var d=hav([la,ln],[cell[m].lat,cell[m].lng]);if(d<dmin){dmin=d;best=cell[m];}}
-   }
-   if(best&&!VIS_LIVE.has(best.id)){VIS_LIVE.add(best.id);cambio=true;}
+   // Apps viejas mandan visitas sin fecha: solo marcan "visitado", sin pisar la fecha real ('').
+   var f=(arr[j].f&&/^\d{4}-\d{2}-\d{2}/.test(arr[j].f))?String(arr[j].f).slice(0,10):'';
+   if(f>HOY)f=HOY;
+   var best=cercano(la,ln,150);if(!best)continue;
+   var prev=VIS_LIVE[best.id];
+   if(prev===undefined||f>prev){VIS_LIVE[best.id]=f;cambio=true;}
   }
   if(cambio&&typeof filtrar==='function')filtrar();
  }catch(e){}
 };
+window.ebSetComercial=function(arr){
+ try{
+  if(!Array.isArray(arr))return;
+  COM={};
+  for(var j=0;j<arr.length;j++){
+   var c=arr[j],la=+c.lat,ln=+c.lng;if(!isFinite(la)||!isFinite(ln))continue;
+   var p=cercano(la,ln,150);
+   if(!p){
+    var k='com:'+la.toFixed(5)+','+ln.toFixed(5);
+    p=COM_EXTRA[k];
+    if(!p){p={id:k,lat:la,lng:ln,n:String(c.n||'Negocio'),c:'',e:'',t:c.tipo==='sucursal'?'payjoy':'payphone',extra:true};
+     COM_EXTRA[k]=p;PUNTOS.push(p);_grid(p);}
+   }
+   (COM[p.id]||(COM[p.id]=[])).push({tipo:c.tipo,n:String(c.n||''),det:String(c.det||''),vencida:!!c.vencida});
+  }
+  for(var id in COM)COM[id].sort(function(a,b){return (COM_PRIO[a.tipo]-COM_PRIO[b.tipo])||((b.vencida?1:0)-(a.vencida?1:0));});
+  filtrar();
+  if(selId!=null){var x=FILTRADOS.find(function(y){return y.p.id===selId;});if(x)seleccionar(x);}
+ }catch(e){}
+};
 function filtrar(){
- const q=($('q').value||'').trim().toLowerCase(),fe=$('fEstado').value,fv=$('fVend').value;
+ const q=($('q').value||'').trim().toLowerCase(),fe=$('fEstado').value,fv=$('fVend').value,fc=$('fCom').value;
  FILTRADOS=[];
  for(const p of PUNTOS){
   const por=VP[p.id]||null;
+  const com=COM[p.id]||null;
   const _mio=LOCK?(por&&por[LOCK]):(por!=null);
-  if(LOCK&&ZONA&&ZONA.length&&!ZONA.includes(p.e)&&!_mio)continue;
+  if(LOCK&&ZONA&&ZONA.length&&!ZONA.includes(p.e)&&!_mio&&!com)continue;
+  if(p.extra&&!com)continue;   // punto comercial que ya no aplica
   if(fe&&p.e!==fe)continue;
-  if(q&&!((p.n||'').toLowerCase().includes(q)||(p.c||'').toLowerCase().includes(q)))continue;
+  if(q&&!((p.n||'').toLowerCase().includes(q)||(p.c||'').toLowerCase().includes(q)||(com&&com.some(function(c){return c.n.toLowerCase().includes(q);}))))continue;
   let inf=null,quien=null;
   if(LOCK){if(por&&por[LOCK]){inf=por[LOCK];quien=LOCK;}}
   else if(fv){if(por&&por[fv]){inf=por[fv];quien=fv;}}
   else if(por){for(const k in por){if(!inf||por[k].f>inf.f){inf=por[k];quien=k;}}}
   if(!LOCK&&fv&&!inf)continue;
-  var vloc=VIS_LOCAL.has(p.id)||VIS_LIVE.has(p.id);
-  if(vloc&&!inf){inf={f:'hoy',d:0,c:''};quien=quien||'tú';}
-  FILTRADOS.push({p:p,inf:inf,quien:quien,v:(!!inf)||vloc});
+  // Fecha de la última visita: la más reciente entre la del servidor, la en vivo y la de esta sesión.
+  var lf=VIS_LIVE[p.id];
+  if(lf==='')lf=inf?null:HOY;          // visita sin fecha: cuenta como visitado solo si no hay otra
+  if(VIS_LOCAL.has(p.id))lf=HOY;
+  if(lf&&(!inf||lf>inf.f)){inf={f:lf,d:inf?inf.d:0,c:inf?inf.c:''};quien=quien||(LOCK||'');}
+  var v=!!inf;
+  var rv=v&&diasDesde(inf.f)>REVISITA_DIAS;
+  if(fc==='pend'&&v)continue;
+  if(fc==='rv'&&!rv)continue;
+  if((fc==='consigna'||fc==='sucursal'||fc==='cliente')&&!(com&&com.some(function(c){return c.tipo===fc;})))continue;
+  FILTRADOS.push({p:p,inf:inf,quien:quien,v:v,rv:rv,com:com});
  }
  stats();pintar();if(listaOn)pintarLista();
  if(primera&&FILTRADOS.length){primera=false;try{map.fitBounds(FILTRADOS.map(x=>[x.p.lat,x.p.lng]),{padding:[60,60],maxZoom:12});}catch(e){}}
 }
-function addPin(x){const m=L.marker([x.p.lat,x.p.lng],{icon:pinIcon(x.v,selId===x.p.id,TP(x.p),x.p.nuevo),keyboard:false});
+function addPin(x){const m=L.marker([x.p.lat,x.p.lng],{icon:pinIcon(x,selId===x.p.id),keyboard:false});
  m.on('click',function(){seleccionar(x);});capa.addLayer(m);}
-function addDot(x){capaDots.addLayer(L.circleMarker([x.p.lat,x.p.lng],{renderer:canvasR,interactive:false,
- radius:x.p.nuevo?5:4,color:'#fff',weight:1,fillColor:x.p.nuevo?'#F5821F':(x.v?'#E5322D':'#2E7DF6'),fillOpacity:.95}));}
+function addDot(x){var cc=comColor(x.com);
+ capaDots.addLayer(L.circleMarker([x.p.lat,x.p.lng],{renderer:canvasR,interactive:false,
+ radius:cc?6:(x.p.nuevo?5:4),color:cc||'#fff',weight:cc?2.5:1,
+ fillColor:x.p.nuevo?'#F5821F':(x.rv?'#EAB308':(x.v?'#E5322D':'#2E7DF6')),fillOpacity:.95}));}
 function pintar(){
  capa.clearLayers();capaDots.clearLayers();
  const b=map.getBounds().pad(0.15),z=map.getZoom();let n=0;   // pad: pequeño buffer para no recortar al borde
@@ -281,15 +374,28 @@ function pintar(){
 }
 function stats(){
  $('sComp').textContent=FILTRADOS.filter(x=>x.v).length;
- let c;if(userLL){c=FILTRADOS.filter(x=>!x.v&&hav(userLL,[x.p.lat,x.p.lng])<3000).length;}
- else{const b=map.getBounds();c=FILTRADOS.filter(x=>!x.v&&b.contains([x.p.lat,x.p.lng])).length;}
+ let c;if(userLL){c=FILTRADOS.filter(x=>(!x.v||x.rv)&&hav(userLL,[x.p.lat,x.p.lng])<3000).length;}
+ else{const b=map.getBounds();c=FILTRADOS.filter(x=>(!x.v||x.rv)&&b.contains([x.p.lat,x.p.lng])).length;}
  $('sCerca').textContent=c;
 }
 function seleccionar(x){
  selId=x.p.id;const p=x.p;
  $('cNombre').textContent=p.n;
- $('cEstado').textContent=x.v?('Última visita: '+(x.inf?x.inf.f:'—')+(x.quien?' · '+x.quien:'')):'No visitado';
- $('cDot').className='sdot '+(x.v?'r':'a');
+ if(x.v&&x.inf){var dd=diasDesde(x.inf.f);
+  $('cEstado').textContent=(x.rv?'Toca revisita · ':'Última visita: ')+(x.inf.f===HOY?'hoy':x.inf.f+' (hace '+dd+' día'+(dd===1?'':'s')+')')+(x.quien?' · '+x.quien:'');
+ }else $('cEstado').textContent='No visitado';
+ $('cDot').className='sdot '+(x.rv?'y':(x.v?'r':'a'));
+ // Situación comercial (solo llega dentro de EB Mobile). Se arma con textContent: sin HTML de la BD.
+ var cb=$('cCom');cb.innerHTML='';
+ if(x.com&&x.com.length){
+  x.com.slice(0,4).forEach(function(c){
+   var row=document.createElement('div');row.className='comrow';
+   var dot=document.createElement('i');dot.style.background=COM_COLOR[comClave(c)];row.appendChild(dot);
+   var tx=document.createElement('div');var b=document.createElement('b');b.textContent=COM_LBL[comClave(c)]+(c.n&&c.n!==p.n?' · '+c.n:'');
+   var sm=document.createElement('small');sm.textContent=c.det;tx.appendChild(b);tx.appendChild(sm);row.appendChild(tx);cb.appendChild(row);
+  });
+  cb.style.display='block';
+ }else cb.style.display='none';
  const dist=userLL?hav(userLL,[p.lat,p.lng]):null;
  $('cDist').textContent=dist!=null?(fmtDist(dist)+' · '+prox(dist)):((p.c?p.c+' · ':'')+p.e);
  if(ADMIN){$('tsel').style.display='flex';$('cTipo').style.display='none';
@@ -334,11 +440,16 @@ function ebVisitaResult(ok,detalle){
  }
 }
 window.ebVisitaResult=ebVisitaResult;
-window.addEventListener('message',function(e){var m=e.data;if(!m)return;if(m.type==='ebVisitaResult')ebVisitaResult(!!m.ok,m.detalle||'');else if(m.type==='ebVisitas'&&m.visitas)window.ebSetVisitas(m.visitas);});
+window.addEventListener('message',function(e){var m=e.data;if(!m)return;if(m.type==='ebVisitaResult')ebVisitaResult(!!m.ok,m.detalle||'');else if(m.type==='ebVisitas'&&m.visitas)window.ebSetVisitas(m.visitas);else if(m.type==='ebComercial'&&m.puntos)window.ebSetComercial(m.puntos);});
+function _esc(s){return String(s==null?'':s).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];});}
 function pintarLista(){
  const L2=$('lista');const arr=FILTRADOS.slice(0,400);
- L2.innerHTML=arr.map(function(x,i){return "<div class='litem' data-i='"+i+"'><div class='lic "+(x.v?'v':'')+"'>"+iconoDe(TP(x.p))+"</div>"
-  +"<div class='lb'><b>"+x.p.n+"</b><small>"+(x.p.c?x.p.c+' · ':'')+x.p.e+" · "+(TP(x.p)==='payjoy'?'Tienda PayJoy':'Tienda PayPhone')+"</small></div>"
+ L2.innerHTML=arr.map(function(x,i){var c=comPrincipal(x.com);
+  var sub=c?("<span style='color:"+COM_COLOR[comClave(c)]+";font-weight:800'>"+_esc(COM_LBL[comClave(c)])+"</span> · "+_esc(c.det))
+   :((x.p.c?_esc(x.p.c)+' · ':'')+_esc(x.p.e)+" · "+(TP(x.p)==='payjoy'?'Tienda PayJoy':'Tienda PayPhone'));
+  if(x.rv)sub="<span style='color:#B45309;font-weight:800'>Revisita</span> · "+sub;
+  return "<div class='litem' data-i='"+i+"'><div class='lic "+(x.rv?'rv':(x.v?'v':''))+"'>"+iconoDe(TP(x.p))+"</div>"
+  +"<div class='lb'><b>"+_esc(x.p.n)+"</b><small>"+sub+"</small></div>"
   +"<div class='lgo'>Ver ›</div></div>";}).join('')||"<div style='text-align:center;color:#7A879C;margin-top:40px'>Sin resultados</div>";
  L2._arr=arr;
 }
@@ -364,7 +475,9 @@ function cerrarCard(){$('card').style.display='none';selId=null;if(!listaOn)pint
 $('cClose').onclick=cerrarCard;
 $('segMapa').onclick=verMapa;$('segLista').onclick=verLista;
 $('btnFiltrar').onclick=function(){$('panel').classList.toggle('show');};
-$('q').oninput=filtrar;$('fEstado').onchange=filtrar;$('fVend').onchange=filtrar;
+$('q').oninput=filtrar;$('fEstado').onchange=filtrar;$('fVend').onchange=filtrar;$('fCom').onchange=filtrar;
+// Fuera de EB Mobile no hay datos comerciales: se ocultan esas opciones y su leyenda.
+if(!EMBED){document.querySelectorAll('[data-com]').forEach(function(el){el.remove();});}
 $('btnLoc').onclick=function(){if(!navigator.geolocation){alert('Tu dispositivo no permite ubicación.');return;}
  navigator.geolocation.getCurrentPosition(function(pos){
   userLL=[pos.coords.latitude,pos.coords.longitude];
@@ -393,8 +506,9 @@ $('btnRuta').onclick=function(){
   if(rutaActiva){map.removeLayer(capaRuta);capaRuta=L.layerGroup();rutaActiva=false;$('btnRuta').classList.remove('on');$('rutaGo').style.display='none';return;}
   var start=userLL||[map.getCenter().lat,map.getCenter().lng];
   var b=map.getBounds();
-  var cand=FILTRADOS.filter(function(x){return !x.v && b.contains([x.p.lat,x.p.lng]);});
-  if(!cand.length){alert('No hay prospectos pendientes en esta vista para armar la ruta. Acércate a tu zona.');return;}
+  // Pendientes = sin visitar + los que ya tocan revisita.
+  var cand=FILTRADOS.filter(function(x){return (!x.v||x.rv) && b.contains([x.p.lat,x.p.lng]);});
+  if(!cand.length){alert('No hay negocios pendientes ni para revisita en esta vista. Acércate a tu zona.');return;}
   var rest=cand.slice(), ruta=[], cur=start, CAP=Math.min(12,rest.length);
   for(var i=0;i<CAP;i++){
     var bi=-1,bd=Infinity;
