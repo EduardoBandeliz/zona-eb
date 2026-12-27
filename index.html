@@ -172,6 +172,7 @@ z-index:2000;background:#eaf0f6;color:var(--eb);font-size:15px;font-weight:700}
    <option value='rv'>Para revisita (+30 días)</option>
    <option value='consigna' data-com='1'>Con consigna / saldo</option>
    <option value='sucursal' data-com='1'>Sucursales PayJoy/PayPhone</option>
+   <option value='dormido' data-com='1'>Clientes dormidos (+30 días sin comprar)</option>
    <option value='cliente' data-com='1'>Clientes</option>
   </select>
   <div class='ley' id='ley'>
@@ -179,6 +180,7 @@ z-index:2000;background:#eaf0f6;color:var(--eb);font-size:15px;font-weight:700}
    <span><i style='background:#E5322D'></i>Visitado</span>
    <span><i style='background:#EAB308'></i>Revisita</span>
    <span><i style='background:#F5821F'></i>Punto nuevo</span>
+   <span><i style='background:#DB2777'></i>Cliente dormido</span>
    <span data-com='1'><i class='ring' style='border-color:#7C3AED'></i>Consigna</span>
    <span data-com='1'><i class='ring' style='border-color:#BE123C'></i>Consigna +30 días</span>
    <span data-com='1'><i class='ring' style='border-color:#12A26A'></i>Sucursal</span>
@@ -261,9 +263,9 @@ function _ymd(d){return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0
 const HOY=_ymd(new Date());
 function diasDesde(f){var t=Date.parse(String(f).slice(0,10)+'T12:00:00');return isFinite(t)?Math.max(0,Math.floor((Date.now()-t)/864e5)):0;}
 // ---- Situación comercial: la inyecta la app con la sesión del usuario. NUNCA viene en este HTML. ----
-const COM_COLOR={consigna:'#7C3AED',vencida:'#BE123C',sucursal:'#12A26A',cliente:'#1E3A8A'};
-const COM_LBL={consigna:'Consigna',vencida:'Consigna +30 días',sucursal:'Sucursal',cliente:'Cliente'};
-const COM_PRIO={consigna:0,sucursal:1,cliente:2};
+const COM_COLOR={consigna:'#7C3AED',vencida:'#BE123C',dormido:'#DB2777',sucursal:'#12A26A',cliente:'#1E3A8A'};
+const COM_LBL={consigna:'Consigna',vencida:'Consigna +30 días',dormido:'Cliente dormido',sucursal:'Sucursal',cliente:'Cliente'};
+const COM_PRIO={consigna:0,dormido:1,sucursal:2,cliente:3};
 var COM={};          // id de punto -> [items comerciales]
 var COM_EXTRA={};    // puntos creados para negocios comerciales que no están en el mapa
 function comClave(c){return c.tipo==='consigna'&&c.vencida?'vencida':c.tipo;}
@@ -362,7 +364,7 @@ function filtrar(){
   var rv=v&&diasDesde(inf.f)>REVISITA_DIAS;
   if(fc==='pend'&&v)continue;
   if(fc==='rv'&&!rv)continue;
-  if((fc==='consigna'||fc==='sucursal'||fc==='cliente')&&!(com&&com.some(function(c){return c.tipo===fc;})))continue;
+  if((fc==='consigna'||fc==='dormido'||fc==='sucursal'||fc==='cliente')&&!(com&&com.some(function(c){return c.tipo===fc;})))continue;
   FILTRADOS.push({p:p,inf:inf,quien:quien,v:v,rv:rv,com:com});
  }
  stats();pintar();if(listaOn)pintarLista();
